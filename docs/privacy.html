@@ -56,12 +56,12 @@
 
     <section class="card">
       <h2>3. User-Initiated Link Preview &amp; Optional Self-Hosted Sync</h2>
-      <p>When you paste a product link in Track Item and tap <em>Fetch</em>, your device makes a direct, user-initiated request to read public OpenGraph or structured product metadata (such as title and price) so you do not have to type it manually. If you explicitly turn on optional <em>Self-Hosted Sync</em> in Settings and enter your own server URL, Fairlow communicates only with the server address you configure. When disabled, Fairlow makes zero background network requests.</p>
+      <p>When you paste a product link in Track Item and tap <em>Fetch</em>, your device requests that page directly from the store to read its title and price. It requests the same page again when you open the app, and in the background when iOS allows it, to check for price changes. As with any visit, the store sees your internet address. Product names you type are not sent anywhere unless you open a store link yourself. If you explicitly turn on optional <em>Self-Hosted Sync</em> in Settings and enter your own server URL, Fairlow communicates only with the server address you configure. When it is off, Fairlow contacts only the stores whose links you added.</p>
     </section>
 
     <section class="card">
       <h2>4. Local Notifications</h2>
-      <p>Notification permission is requested only if you opt in on the Alerts screen. All alerts (including your minimum % drop threshold, High-Priority Starred alerts, and New Version Arrival Radar) are evaluated and scheduled locally on your device.</p>
+      <p>Notification permission is requested only if you opt in on the Alerts screen. All alerts (including your minimum % drop threshold and High-Priority Starred alerts) are evaluated and scheduled locally on your device.</p>
     </section>
 
     <section class="card">
