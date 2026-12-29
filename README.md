@@ -1,6 +1,6 @@
-# PricePulse Public Support & Privacy Site
+# Fairlow Public Support & Privacy Site
 
-Public GitHub Pages host for the PricePulse iOS & iPadOS App Store listings:
+Public GitHub Pages host for the Fairlow iOS & iPadOS App Store listings:
 
 - **Home:** https://saranrt5.github.io/pricepulse-site/
 - **Privacy Policy:** https://saranrt5.github.io/pricepulse-site/privacy.html
