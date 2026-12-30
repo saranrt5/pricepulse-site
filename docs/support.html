@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fairlow — Support</title>
+  <title>Fairlow support</title>
   <style>
     :root {
       --bg: #0B1526;
@@ -34,38 +34,68 @@
     }
     h2 { font-size: 16px; color: var(--accent); margin: 0 0 8px; }
     p, li { font-size: 15px; color: var(--ink); }
+    p { margin: 0 0 10px; }
+    p:last-child { margin-bottom: 0; }
     ul { margin: 8px 0 0; padding-left: 20px; }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
+    a { color: var(--accent); }
     footer { margin-top: 28px; color: var(--muted); font-size: 13px; }
   </style>
 </head>
 <body>
   <main class="wrap">
     <h1>Fairlow Support</h1>
-    <div class="meta">Help &amp; FAQ for Fairlow on iPhone and iPad</div>
+    <div class="meta">Help for Fairlow on iPhone and iPad</div>
 
     <section class="card">
-      <h2>Getting Started</h2>
+      <h2>Getting started</h2>
       <ul>
-        <li><strong>Track an Item:</strong> Tap <strong>+</strong> in the top-right corner of Watchlist, paste a product link and tap <strong>Fetch</strong> to read its name and price from the store. Some stores don&rsquo;t let apps read their pages. Then enter the price you see, and update it when it changes.</li>
-        <li><strong>Adjust Urgency:</strong> Pick any of the 7 urgency presets (<em>Ultra Patient</em> through <em>Need Today</em>) or drag the slider to see real-time <strong>Buy Now</strong>, <strong>Price May Drop</strong>, and <strong>Wait</strong> advice.</li>
-        <li><strong>Customize Alerts:</strong> Go to <strong>Settings &rarr; Alerts</strong> to set your minimum % price drop threshold (5%–40%) and turn <strong>High-Priority Starred Alerts</strong> on or off.</li>
-        <li><strong>One-Click Lowest Seller:</strong> Tap any store under <strong>Lowest Seller &amp; Store Links</strong> or the <strong>Shop</strong> button to jump directly to the cheapest seller.</li>
+        <li><strong>Search.</strong> Type a product name or model number. The brand and model number together work best. Fairlow asks the approved stores and shows up to three of the lowest prices, new and in stock.</li>
+        <li><strong>Save.</strong> Pick a price and say how much you need the product: Need it now, Soon, Can wait, or Only a great price.</li>
+        <li><strong>Wait.</strong> Fairlow checks the price and stock, usually about once a day, and tells you when it looks like a good time to buy.</li>
       </ul>
     </section>
 
     <section class="card">
-      <h2>100% On-Device &amp; Offline First</h2>
-      <p>Fairlow runs completely on your device with no account required. If you run your own self-hosted Fairlow server, you can optionally connect it under <strong>Settings &rarr; Sync</strong>.</p>
+      <h2>Why can&rsquo;t it find my product?</h2>
+      <p>Fairlow can search only stores that allow apps to ask for prices. Today those are 11 headphone and audio stores. For anything else, open the product&rsquo;s page in Safari, tap Share and pick Fairlow, or paste the link under Search.</p>
     </section>
 
     <section class="card">
-      <h2>Report an Issue or Request a Feature</h2>
-      <p>Need help? Open a support issue at <a href="https://github.com/saranrt5/pricepulse-site/issues">github.com/saranrt5/pricepulse-site/issues</a>, or review our <a href="./privacy.html">Privacy Policy</a>.</p>
+      <h2>Amazon, Best Buy, Target and Walmart</h2>
+      <p>These stores don&rsquo;t allow automatic checks. You can still save a link from them and type the price you see. Fairlow reminds you to update it, and won&rsquo;t notice a change by itself.</p>
     </section>
 
-    <footer>Fairlow &middot; Independent Personal Price Tracker for iOS &amp; iPadOS</footer>
+    <section class="card">
+      <h2>Prices don&rsquo;t update by themselves</h2>
+      <ul>
+        <li>Turn on Background App Refresh for Fairlow in iPhone Settings.</li>
+        <li>Don&rsquo;t swipe Fairlow away in the app switcher. That stops its checks until you open it again.</li>
+        <li>iPhone decides when background checks run, and Low Power Mode pauses them. <strong>Settings &rarr; Check history</strong> in Fairlow shows when they ran.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>I don&rsquo;t get alerts</h2>
+      <p>Check that notifications are on in Fairlow&rsquo;s Settings. Fairlow sends at most two alerts a day and five a week, and none between 10 PM and 8 AM. A product you need now can go past that limit. In the first four weeks it knows little about a product&rsquo;s usual price, so it says less.</p>
+    </section>
+
+    <section class="card">
+      <h2>Are the prices final?</h2>
+      <p>No. Prices are before shipping and tax, and they can change between Fairlow&rsquo;s check and your visit. The store&rsquo;s own page always decides.</p>
+    </section>
+
+    <section class="card">
+      <h2>I have a new phone</h2>
+      <p>Your list stays on the phone it was made on, and no copy exists anywhere else. On a new phone you start a new list.</p>
+    </section>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <p>Open an issue at <a href="https://github.com/saranrt5/pricepulse-site/issues">github.com/saranrt5/pricepulse-site/issues</a>. It is public, so leave out personal details and anything you would rather keep private. If you use a test version, you can write to us privately: open TestFlight, choose Fairlow and tap Send Beta Feedback.</p>
+      <p>See also the <a href="./privacy.html">privacy policy</a>.</p>
+    </section>
+
+    <footer>Fairlow is an independent app. It is not affiliated with, endorsed by or sponsored by any store or by Shopify.</footer>
   </main>
 </body>
 </html>
