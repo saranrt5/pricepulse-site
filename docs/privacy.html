@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fairlow — Privacy Policy</title>
+  <title>Fairlow privacy policy</title>
   <style>
     :root {
       --bg: #0B1526;
@@ -33,48 +33,74 @@
       margin-bottom: 16px;
     }
     h2 { font-size: 16px; color: var(--accent); margin: 0 0 8px; }
-    p { margin: 0; font-size: 15px; color: var(--ink); }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
+    p, li { font-size: 15px; color: var(--ink); }
+    p { margin: 0 0 10px; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    a { color: var(--accent); }
     footer { margin-top: 28px; color: var(--muted); font-size: 13px; }
   </style>
 </head>
 <body>
   <main class="wrap">
     <h1>Fairlow Privacy Policy</h1>
-    <div class="meta">Effective Date: December 2026 · Universal iOS &amp; iPadOS App</div>
+    <div class="meta">Effective December 30, 2026 &middot; Fairlow for iPhone and iPad</div>
 
     <section class="card">
-      <h2>1. Data We Collect</h2>
-      <p>Fairlow does <strong>not</strong> collect, sell, rent, or transmit personal data to third-party servers or advertisers. No account or sign-in is required. Your tracked items, custom categories, alert rules, buying urgency preference, and ZIP code sales-tax estimate are stored locally on your device.</p>
+      <h2>The short version</h2>
+      <p>Fairlow keeps your list on your phone, encrypted. We have no server that receives it, and we don&rsquo;t collect, sell or share what you look for. There is no account, no advertising and no usage tracking.</p>
     </section>
 
     <section class="card">
-      <h2>2. Zero Analytics &amp; Zero Tracking</h2>
-      <p>Fairlow contains zero third-party analytics SDKs, zero advertising SDKs, and zero cross-app tracking (<code>NSPrivacyTracking = false</code>). In App Store Connect privacy disclosures, Fairlow reports <strong>Data Not Collected</strong>.</p>
+      <h2>What stays on your phone</h2>
+      <p>Your saved products, their price history, your recent searches, how much you need each product, and your settings. Fairlow encrypts them with a key that is kept in your phone&rsquo;s Keychain and never leaves the phone. The list isn&rsquo;t included in backups, so it doesn&rsquo;t move to a new phone.</p>
+      <p>Face ID, Touch ID or your passcode opens the list. iOS does that check, and Fairlow never sees your face, fingerprint or passcode.</p>
     </section>
 
     <section class="card">
-      <h2>3. User-Initiated Link Preview &amp; Optional Self-Hosted Sync</h2>
-      <p>When you paste a product link in Track Item and tap <em>Fetch</em>, your device requests that page directly from the store to read its title and price. It requests the same page again when you open the app, and in the background when iOS allows it, to check for price changes. As with any visit, the store sees your internet address. Product names you type are not sent anywhere unless you open a store link yourself. If you explicitly turn on optional <em>Self-Hosted Sync</em> in Settings and enter your own server URL, Fairlow communicates only with the server address you configure. When it is off, Fairlow contacts only the stores whose links you added.</p>
+      <h2>What stores see</h2>
+      <p>Your phone asks stores directly. Nothing passes through us. A store that Fairlow asks receives:</p>
+      <ul>
+        <li>The words you search for, or the ID of the product being checked.</li>
+        <li>That you are shopping in the United States, and that the question comes from the Fairlow app.</li>
+        <li>Your internet address, as with any website you visit.</li>
+      </ul>
+      <p style="margin-top:10px">Fairlow sends no name, email address, device ID or cookies. A search goes to every approved store that is turned on in Settings. A saved product is checked only at its own store. If you add a link to another store, that store is asked too.</p>
+      <p>Shopify runs these stores&rsquo; catalogs, so it could see searches sent to several of them. The stores and Shopify handle what they receive under their own privacy policies.</p>
     </section>
 
     <section class="card">
-      <h2>4. Local Notifications</h2>
-      <p>Notification permission is requested only if you opt in on the Alerts screen. All alerts (including your minimum % drop threshold and High-Priority Starred alerts) are evaluated and scheduled locally on your device.</p>
+      <h2>When you open a store</h2>
+      <p>If you open a store&rsquo;s page from Fairlow, it opens in your browser or in that store&rsquo;s app. If you choose a big retailer from a search, your search words are part of the address. From then on that store&rsquo;s own privacy policy applies, and Fairlow can&rsquo;t see what you do there.</p>
     </section>
 
     <section class="card">
-      <h2>5. Data Control &amp; Deletion</h2>
-      <p>You can delete individual tracked items at any time, reset all local app data via <strong>Settings &rarr; Restore Sample Watchlist</strong>, or permanently erase all stored data by uninstalling Fairlow from your device.</p>
+      <h2>Links you share to Fairlow</h2>
+      <p>A link shared from Safari or another app waits on your phone until you open Fairlow, and is then deleted from that waiting place. Tracking codes are removed from the link before Fairlow uses it.</p>
     </section>
 
     <section class="card">
-      <h2>6. Contact &amp; Support</h2>
-      <p>Questions about this Privacy Policy? Visit our <a href="./support.html">Support Page</a> or open an issue on <a href="https://github.com/saranrt5/pricepulse-site/issues">github.com/saranrt5/pricepulse-site/issues</a>.</p>
+      <h2>Notifications</h2>
+      <p>Your phone decides when to alert you and creates the notification itself. No notification passes through us. Product names are hidden on the lock screen unless you turn them on.</p>
     </section>
 
-    <footer>Fairlow is an independent personal price-tracking utility and is not affiliated with, endorsed by, or sponsored by any third-party retailer.</footer>
+    <section class="card">
+      <h2>Test versions and crash reports</h2>
+      <p>If you use a test version through Apple&rsquo;s TestFlight, Apple sends us crash reports and basic details, such as your device model, iOS version and how often you opened the test version. If we invited you by email, we also see your name and address there. If you send feedback, we also receive your message, any screenshot you attach, and your email address if you give it. A screenshot can show products on your list. We use this only to fix and improve Fairlow.</p>
+      <p>In the App Store version, Apple shares crash reports with us only if you allow it in iPhone Settings, under Privacy &amp; Security, Analytics &amp; Improvements.</p>
+    </section>
+
+    <section class="card">
+      <h2>Deleting your data</h2>
+      <p>You can delete one product at any time. <strong>Settings &rarr; Erase everything</strong> deletes the whole list, its history, your settings and the encryption key. Deleting the app deletes the list too. We have no copy, so we can&rsquo;t restore it.</p>
+    </section>
+
+    <section class="card">
+      <h2>Changes and questions</h2>
+      <p>If this policy changes, the new version and its date appear on this page. For questions, see the <a href="./support.html">support page</a> or write at <a href="https://github.com/saranrt5/pricepulse-site/issues">github.com/saranrt5/pricepulse-site/issues</a>. Anything posted there is public, so leave out personal details.</p>
+    </section>
+
+    <footer>Fairlow is an independent app. It is not affiliated with, endorsed by or sponsored by any store or by Shopify.</footer>
   </main>
 </body>
 </html>
